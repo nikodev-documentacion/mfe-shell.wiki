@@ -67,9 +67,9 @@ _Directiva encargada de declarar la busqueda del recurso_
 - mfe-parcel -> _representa el nombre con el cual se reconoce el recuso remoto_
 - \<url\> -> _representa el link de busqueda del recurso_
 
+***
 
-
-
+_Esto nos da la base para poder comenzar a trabajar con el proyecto, ahora pasaremos a configurar el render._
 
 
 

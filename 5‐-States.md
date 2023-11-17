@@ -1,0 +1,2 @@
+### Estados compartidos
+

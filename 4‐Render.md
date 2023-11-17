@@ -22,7 +22,15 @@ la posibilidad de manejar dicho error con un fallback, el cual no será mas que 
 disponible.
 
 
+***
 
+### Punto intermedio
+
+En el directorio parcel se realiza el llamado al parcel de manera lazy.
+Esto nos retorna un **LazyExoticComponent** el cual vamos a pasar como parametro de nuestro 
+componente encargado de manejar errores de render. 
+Si todo sale bien nos retorna el parcel de lo contrario retornará 
+la tarjeta de recurso no disponible.
 
 
 

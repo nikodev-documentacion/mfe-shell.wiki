@@ -64,8 +64,8 @@ _Directiva encargada de declarar la busqueda del recurso_
         "mfe-parcel": "http://localhost:5001/assets/parcel.js",
       },
 
-"mfe-parcel" -> _representa el nombre con el cual se reconoce el recuso remoto_
-"<url>" -> _representa el link de busqueda del recurso_
+- mfe-parcel -> _representa el nombre con el cual se reconoce el recuso remoto_
+- \<url\> -> _representa el link de busqueda del recurso_
 
 
 

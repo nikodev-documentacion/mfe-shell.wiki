@@ -58,6 +58,14 @@ export default defineConfig({
 });
 
 ```
+_Directiva encargada de declarar la busqueda del recurso_
+
+ remotes: {
+        "mfe-parcel": "http://localhost:5001/assets/parcel.js",
+      },
+
+"mfe-parcel" -> _representa el nombre con el cual se reconoce el recuso remoto_
+"<url>" -> _representa el link de busqueda del recurso_
 
 
 

@@ -42,7 +42,7 @@ export default defineConfig({
     federation({
       name: "mfe-shell",
       remotes: {
-        "mfe-parcel": "http://localhost:5001/assets/parcel.js",
+        "mfe-parcel": "http://localhost:5001/assets/mfe-parcel-entry.js",
       },
       shared: ["react", "react-dom"],
     }),
@@ -54,7 +54,7 @@ export default defineConfig({
     minify: false,
     cssCodeSplit: false,
   },
-  base: "/",
+  base: "/mfe-shell/",
 });
 
 ```

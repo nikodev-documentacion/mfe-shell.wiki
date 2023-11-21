@@ -42,7 +42,7 @@ VITE_EXAMPLE_URL="http://urldeprueba.com"
 
 En el App.tsx agregamos 
 
-   console.log(import.meta.env.VITE_EXAMPLE_URL)
+   `console.log(import.meta.env.VITE_EXAMPLE_URL)`
 
 
 Ejcutamos en la consola 

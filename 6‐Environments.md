@@ -39,8 +39,10 @@ VITE_EXAMPLE_URL="http://urldeprueba.com"
 [Vite mode](https://vitejs.dev/guide/env-and-mode)
 
 
-En el App.tsx agregamos un console.log(import.meta.env.VITE_EXAMPLE_URL)
+***
 
+
+En el App.tsx agregamos un console.log(import.meta.env.VITE_EXAMPLE_URL)
 
 Ejcutamos en la consola 
 

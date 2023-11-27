@@ -13,7 +13,7 @@ Esta es una implementación de concepto que muestra parte del alcance que nos br
 * environments
    > Recurso de archivos de variables de entorno y acceso a las mismas.
 * router
-   > Implementación base del route de react router dom.<b/>
+   > Implementación base del route de react router dom.\n
    > Reutilización de Layouts y componentes.<b/>
    > Menú dinámico a partir de un JSON.<b/>
    > Soporta tres tipos de links.<b/>

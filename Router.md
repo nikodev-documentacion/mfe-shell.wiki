@@ -76,4 +76,17 @@ export const router = createBrowserRouter([
 
 
 ```
+### Manejo de errores
+
+Bien en este punto tenemos dos tipos de manejo de errores. 
+1. A nivel de página con el Layout de soporte.
+2. A nivel de componente con componente wrapper de error bundary.
+Ambos renderean la tarjeta de recurso en mantenimiento.
+Asimismo el menú se arma a partir de un objeto json por lo que podriamos facilmente reemplazarlo por un fetching de datos 
+para traer dicha información desde el backend. 
+El menu solo brinda los links de acceso a los recurso de la página. 
+
+
+
+
 

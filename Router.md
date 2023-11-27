@@ -20,8 +20,7 @@ Agregamos el CDN de iconos en el index.html
 
 En el App.tsx probamos el acceso a los componentes de MUI
 
-`        <Button>Click Me!</Button>
-        <Icon>star</Icon>`
+`<Button>Click Me!</Button><Icon>star</Icon>`
 
 
 ***

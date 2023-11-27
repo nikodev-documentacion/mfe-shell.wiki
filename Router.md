@@ -105,9 +105,11 @@ para traer dicha información desde el backend.
   3. ErrorPage: esta hace el llamado previo a **errorLoader** para desmostrar como actua el Layout de soporte.
   4. Por último tenemos la ruta de **jsonplaceholder/** con el children de rutas vacio, en este caso también actuará el Layout de soporte.
 
+***
 
+### Screenshot
 
-
+![.](https://github.com/pmNiko/mfe-shell/blob/router/images/router-screenshot.png?raw=true)
 
 
 

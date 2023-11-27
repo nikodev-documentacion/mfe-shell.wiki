@@ -13,10 +13,10 @@ _Esta estrategia es algo rudimentaria pero válida en algunos casos_
 
 ### Screenshots
 
-[.](https://github.com/pmNiko/mfe-shell/blob/router/images/parcel-render.png?raw=true)
+![](https://github.com/pmNiko/mfe-shell/blob/router/images/parcel-render.png?raw=true)
 
 
-[.](https://github.com/pmNiko/mfe-shell/blob/router/images/parcel-render-data.png?raw=true)
+![](https://github.com/pmNiko/mfe-shell/blob/router/images/parcel-render-data.png?raw=true)
 
 
 

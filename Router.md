@@ -111,7 +111,9 @@ para traer dicha información desde el backend.
 
 ![](https://github.com/pmNiko/mfe-shell/blob/router/images/router-screenshot.png?raw=true)
 
+![](https://github.com/pmNiko/mfe-shell/blob/router/images/router-parcel-error.png?raw=true)
 
+![](https://github.com/pmNiko/mfe-shell/blob/router/images/router-page-error.png?raw=true)
 
 
 

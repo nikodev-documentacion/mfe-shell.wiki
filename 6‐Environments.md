@@ -1,5 +1,7 @@
 ### Entornos de ejecución
 
+[Rama enlazada](https://github.com/pmNiko/mfe-shell/tree/environments)
+
 ***
 
 Bien ahora que ya tenemos una base vamos a configurar vite par acceder a sus variables de entorno, 

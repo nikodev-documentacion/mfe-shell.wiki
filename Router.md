@@ -86,6 +86,32 @@ export const router = createBrowserRouter([
 para traer dicha información desde el backend. 
 - El menu solo brinda los links de acceso a los recurso de la página. 
 
+***
+
+### Enrutador
+
+- Usaremos un Layout en común para todas las páginas, haciendo uso del componente Slot, de esta mamera solo estaremos afectando 
+ el main por el momento.
+- La carga de dichas páginas será de manera lazy.
+- Loaders de carga. Nos encontramos cons dos loaders:
+  1. loaderItemsMenu: este simula la petición de datos del menú.
+  2. errorLoader: genera un error en la petición de datos.
+- Por último tenemos las primeras páginas del App Shell:
+  1. HomeOage: será el index de la app. Esta se encarga de mostrar todos los items accesibles en formato de mini tarjetas.
+     Los datos al igual que el menu los obtiene previamente a travéz del loader. En dichos componentes se debe utilizar el 
+     hook useLoaderData() propio de **rrd**.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

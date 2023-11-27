@@ -100,6 +100,10 @@ para traer dicha información desde el backend.
   1. HomeOage: será el index de la app. Esta se encarga de mostrar todos los items accesibles en formato de mini tarjetas.
      Los datos al igual que el menu los obtiene previamente a travéz del loader. En dichos componentes se debe utilizar el 
      hook useLoaderData() propio de **rrd**.
+  2. ParcelTest: renderera el parcel de prueba con el que hemos venido trabajando. En una segunda card vamos a capturar la 
+     emisión de eventos con un listener para exponer una de las estrategias para compartir estados entre los componentes remotos.
+  3. ErrorPage: esta hace el llamado previo a **errorLoader** para desmostrar como actua el Layout de soporte.
+  4. Por último tenemos la ruta de **jsonplaceholder/** con el children de rutas vacio, en este caso también actuará el Layout de soporte.
 
 
 

@@ -1,3 +1,10 @@
+### Router de la App
+
+[Rama enlazada](https://github.com/pmNiko/mfe-shell/tree/router)
+
+***
+
+
 ### Plantilla de estilos
 
 Primeramente instalamos MUI y el CDN de iconos.

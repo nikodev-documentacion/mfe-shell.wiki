@@ -16,10 +16,6 @@ Esta es una implementación de concepto que muestra parte del alcance que nos br
    > Implementación base del route de react router dom.
    > Reutilización de Layouts y componentes.
    > Menú dinámico a partir de un JSON
-      > Soporta tres tipos de links
-      > 1. Link a refcursos externos.
-      > 2. Link simple directo a un recurso interno. 
-      > 3. Links anidados.
 
 
 ***

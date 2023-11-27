@@ -4,9 +4,7 @@
 
 Esta es una implementación de concepto que muestra parte del alcance que nos brinda la federación de módulos con vite.
 
-
 ***
-
 
 ### Secuencia de ramas del proyecto
 
@@ -24,10 +22,6 @@ Esta es una implementación de concepto que muestra parte del alcance que nos br
       > 3. Links anidados.
       > Los items se ordenan en base a la propiedad de posicionamiento.
       > Cuentan con la ventaja de inhabilitarse y/o protegerse el recurso.
-
-
-
-
 
 ***
 

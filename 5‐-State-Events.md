@@ -7,3 +7,22 @@ En esta primera puesta en marcha se muestra una estrategia que nos brinda la pos
 - Una vez tengamos acceso al conenido en el App Shell ya podriamos pasar a la toma de desición. 
 
 _Esta estrategia es algo rudimentaria pero válida en algunos casos_
+
+
+***
+
+### Screenshots
+
+[.](https://github.com/pmNiko/mfe-shell/blob/router/images/parcel-render.png?raw=true)
+
+
+[.](https://github.com/pmNiko/mfe-shell/blob/router/images/parcel-render-data.png?raw=true)
+
+
+
+
+
+
+
+
+

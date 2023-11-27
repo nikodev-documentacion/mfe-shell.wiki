@@ -17,9 +17,9 @@ Esta es una implementación de concepto que muestra parte del alcance que nos br
   - Reutilización de Layouts y componentes.
   - Menú dinámico a partir de un JSON.
   - Soporta tres tipos de links.
-  - 1 Link a refcursos externos.
-  - 2 Link simple directo a un recurso interno. 
-  - 3 Links anidados.
+    _ 1 Link a refcursos externos.
+    _ 2 Link simple directo a un recurso interno. 
+    _ 3 Links anidados.
   - Los items se ordenan en base a la propiedad de posicionamiento.
   - Cuentan con la ventaja de inhabilitarse y/o protegerse el recurso.
 

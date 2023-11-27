@@ -109,7 +109,7 @@ para traer dicha información desde el backend.
 
 ### Screenshot
 
-![.](https://github.com/pmNiko/mfe-shell/blob/router/images/router-screenshot.png?raw=true)
+![](https://github.com/pmNiko/mfe-shell/blob/router/images/router-screenshot.png?raw=true)
 
 
 

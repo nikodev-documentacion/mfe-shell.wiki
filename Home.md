@@ -21,7 +21,16 @@ Esta es una implementación de concepto que muestra parte del alcance que nos br
       2. Link simple directo a un recurso interno. 
       3. Links anidados.
     - Los items se ordenan en base a la propiedad de posicionamiento.
-    - Cuentan con la ventaja de inhabilitarse y/o protegerse el recurso.
+    - Cuentan con la ventaja de inhabilitarse y/o proteger el recurso.
+  - Rutas
+    - Reutilización del Layout
+    - Uso del Layout de soporte para manejar el error en la carga de la página solicitada.
+    - Loader: fetching de datos previo a la carga de una página.
+    - Carga de páginas de manera lazy.
+    - En este tenemos tres rutas cargadas: 
+      1. Home
+      2. ParcelTest: página creada a partir del parcel.
+      3. ErrorPage: en esta se genera un error en el loader a priori para mostrar el Layout de soporte.
 
 ***
 

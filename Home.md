@@ -11,5 +11,13 @@ Esta es una implementación de concepto que muestra parte del alcance que nos br
 ### Secuencia de ramas del proyecto
 
 * main
+   > Primera inyección del módulo federado.
 * environments
+   > Recurso de archivos de variables de entorno y acceso a las mismas.
 * router
+   > Implementación base del route de react router dom.
+   > Reutilización de Layouts y componentes.
+   > Menú dinámico a partir de un JSON
+      > 
+
+

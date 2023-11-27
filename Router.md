@@ -79,9 +79,10 @@ export const router = createBrowserRouter(
   }
 );
 
-
-
 ```
+_La propiedad basename brinda la posibilidad de colocar los distribuibles dentro de un subdirectorio en el servidor de web. Tal como apache o nginx._
+
+
 ### Manejo de errores
 
 - Bien en este punto tenemos dos tipos de manejo de errores 

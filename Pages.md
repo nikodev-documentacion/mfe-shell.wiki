@@ -10,7 +10,7 @@ Este será un punto intermedio para completar nuestro proyecto y corroborar tran
 Para esto hemos creado las páginas restantes con el contenido arrojado por la API REST y le damos formato solo para representar los datos 
 de manera ordenada.
 
-También se ha creado un componente que encierra la funcionalidad para envolver un componente lazy y mostrar un mensaje de carga al usuario.
+También se ha creado un componente que muestra un fallback en la carga de los componentes lazy.
 
 
 

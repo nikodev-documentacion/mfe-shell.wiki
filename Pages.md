@@ -12,5 +12,7 @@ de manera ordenada.
 
 También se ha creado un componente que muestra un fallback en la carga de los componentes lazy.
 
+![https://github.com/pmNiko/mfe-shell/blob/pages/images/LoadingPage.png?raw=true](.)
+
 
 

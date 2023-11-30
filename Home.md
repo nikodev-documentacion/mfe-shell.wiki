@@ -31,6 +31,13 @@ Esta es una implementación de concepto que muestra parte del alcance que nos br
       1. Home
       2. ParcelTest: página creada a partir del parcel.
       3. ErrorPage: en esta se genera un error en el loader a priori para mostrar el Layout de soporte.
+* pages
+  > Punto intermedio
+    - Se le da formato al proyecto exponiendo parte de los alcances.
+    - Refactor de loader e interfaces.
+    - Distintas estrategias de fetching de datos.
+    - Implementación del customHook useGetApi.
+    - Paginación de elementos.
 
 ***
 

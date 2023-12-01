@@ -51,6 +51,6 @@ Si necesitamos exponer algun modulo desde el App Shell debemos recordar configur
 [App Shell](https://mf-shell.onrender.com/)
 
 
-
+![.](https://github.com/pmNiko/mfe-shell/blob/pages/images/hosting/render.png?raw=true)
  
 

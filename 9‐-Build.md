@@ -43,4 +43,14 @@ export default defineConfig(({ mode }) => {
 ![.](https://github.com/pmNiko/mfe-shell/blob/pages/images/hosting/reload.png?raw=true)
 
 
+Asi con esta configuración estaremos haciendo referencia al basename, al módulo federado y 
+dejaremos configurado el redireccionamiento en caso de refrescar la página.
+Si necesitamos exponer algun modulo desde el App Shell debemos recordar configurar headers para evitar erro de cors.
+
+
+[App Shell](https://mf-shell.onrender.com/)
+
+
+
+ 
 

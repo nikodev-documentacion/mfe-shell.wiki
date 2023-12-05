@@ -42,8 +42,9 @@ Esta es una implementación de concepto que muestra parte del alcance que nos br
     - Paginación de elementos.
 
 * fb-auth
-   > Manejo de sesión de usuario a travéz de Firebase.
-   > Implementación de rutas protegidas. 
+   > Sesión de usuario
+     - Manejo de sesión de usuario a travéz de Firebase.
+     - Implementación de rutas protegidas. 
 
 
 ***

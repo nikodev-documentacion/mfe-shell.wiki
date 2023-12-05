@@ -34,7 +34,15 @@ datos será reflejado en el componente **Profile**.
 - La ruta protegida _isProtectedModule_ se ha envuelto en el componente Protected el cual corrobora si existe 
 una sesión de usuario iniciada, de lo contrario redirige al index.
 
+***
 
+### Screenshots
+
+![.](https://github.com/pmNiko/mfe-shell/blob/fb-auth/images/auth/auth.png)
+
+![.](https://github.com/pmNiko/mfe-shell/blob/fb-auth/images/auth/logged.png)
+
+![.](https://github.com/pmNiko/mfe-shell/blob/fb-auth/images/auth/gallery.png)
 
 
 

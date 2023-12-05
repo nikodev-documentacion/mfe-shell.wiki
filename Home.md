@@ -41,5 +41,10 @@ Esta es una implementación de concepto que muestra parte del alcance que nos br
     - Implementación del customHook useGetApi.
     - Paginación de elementos.
 
+* fb-auth
+   > Manejo de sesión de usuario a travéz de Firebase.
+   > Implementación de rutas protegidas. 
+
+
 ***
 

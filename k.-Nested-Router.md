@@ -7,4 +7,9 @@ Para poder comprender mejor la estrategia de enrutadores anidados revisar el rep
 
 ***
 
-
+> [!NOTE]
+>
+> **Refactor**
+>
+> - Se refactorizaron las rutas.
+> - Creamos un boton de redireccionamiento al Inicio o Home de la App.

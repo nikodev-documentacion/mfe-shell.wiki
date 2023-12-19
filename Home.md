@@ -47,5 +47,12 @@ Esta es una implementación de concepto que muestra parte del alcance que nos br
      - Implementación de rutas protegidas. 
 
 
+* nested-route
+   > Router anidado
+     - la app consumida maneja sus propias rutas.
+     - uso del comodin \*\ para no perder el render a la hora de realizar una recarga manual.
+     - el basepath se utiliza como un path de referencia, parecido a lo que hace HashRouter. 
+
+
 ***
 

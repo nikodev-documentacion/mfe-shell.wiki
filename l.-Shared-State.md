@@ -68,17 +68,17 @@
 
 <p align="center">
     <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell.png" width="45%" />
-    <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-login.png" width="45%" />
+    <img alt="Register" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-register.png" width="45%" />
 </p>
 
 <p align="center">
-    <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-profile.png" width="45%" />
-    <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-authorize.png" width="45%" />
+    <img alt="Login" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-login.png" width="45%" />
+    <img alt="Profile" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-profile.png" width="45%" />  
 </p>
 
 <p align="center">
-    <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-register.png" width="45%" />
-    <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-gallery.png" width="45%" />
+    <img alt="Authorize" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-authorize.png" width="45%" />
+    <img alt="Gallery" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-gallery.png" width="45%" />
 </p>
 
 

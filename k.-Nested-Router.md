@@ -17,14 +17,14 @@ Para poder comprender mejor la estrategia de enrutadores anidados revisar el rep
 
 ***
 
-Por ahora solo hemos diseñado la primera tapa, consumo y uso del micro front en nuestro App Shell.
+Por ahora solo hemos diseñado la primera etapa, consumo y uso del micro front en nuestro App Shell.
 Para lograr que todo tenga sentido debemos conectarlos mediante un stado compartido.
 De esta manera el escenario será el siguiente:
 - Estado de sesión de ususario
 - Acción para login 
 - Acción para logout
 
-Todo esto se logrará a travez de la creación de un stado compartido creado con zustand.
+Todo esto se logrará a travéz de la creación de un estado compartido creado con zustand.
 
 
 

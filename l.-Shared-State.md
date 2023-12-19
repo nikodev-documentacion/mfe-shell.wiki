@@ -60,11 +60,25 @@
 > - Declaraciones de librerías compartidas en el archivo de configuración de vite.
 > - Tener en cuanta el contexto a la hora de programar un redireccionamiento.
  
- 
+---
 
+<p align="center">
+    Sreenshots
+</p>
 
+<p align="center">
+    <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell.png" width="45%" />
+    <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-login.png" width="45%" />
+</p>
 
+<p align="center">
+    <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-profile.png" width="45%" />
+    <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-authorize.png" width="45%" />
+</p>
 
-
+<p align="center">
+    <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-register.png" width="45%" />
+    <img alt="Shell" src="https://github.com/pmNiko/mfe-shell/blob/shared-state/images/final/mf-shell-gallery.png" width="45%" />
+</p>
 
 

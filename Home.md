@@ -54,5 +54,13 @@ Esta es una implementación de concepto que muestra parte del alcance que nos br
      - el basepath se utiliza como un path de referencia, parecido a lo que hace HashRouter. 
 
 
+* shared-state
+   > Compartiendo el estado de un MF
+     - Consideraciones.
+     - Estrategia de implementación.
+     - Conslusiones preliminares.
+     - Conslusiones finales.
+
+
 ***
 

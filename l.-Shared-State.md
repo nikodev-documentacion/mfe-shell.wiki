@@ -2,7 +2,7 @@
 
 [Rama enlazada](https://github.com/pmNiko/mfe-shell/tree/shared-state)
 
-[https://github.com/pmNiko/mf-auth/tree/main](mf-auth /main)
+[mf-auth /main](https://github.com/pmNiko/mf-auth/tree/main)
 
 ---
 
